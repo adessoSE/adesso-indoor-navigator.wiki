@@ -1,0 +1,1 @@
+Welcome to the adesso-indoor-navigator wiki!
